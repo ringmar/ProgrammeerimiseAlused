@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\progalused\\ProgrammeerimiseAlused\\Kodutood\\Kodutoo1\\ArvuArvamine\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A736106D-23DD-B9E9-BD2A-A5D26398AD3B}|ArvuArvamine\\ArvuArvamine.csproj|c:\\users\\user\\progalused\\programmeerimisealused\\kodutood\\kodutoo1\\arvuarvamine\\arvuarvamine\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A736106D-23DD-B9E9-BD2A-A5D26398AD3B}|ArvuArvamine\\ArvuArvamine.csproj|solutionrelative:arvuarvamine\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\progalused\\ProgrammeerimiseAlused\\Kodutood\\Kodutoo1\\ArvuArvamine\\ArvuArvamine\\Program.cs",
+              "RelativeDocumentMoniker": "ArvuArvamine\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\progalused\\ProgrammeerimiseAlused\\Kodutood\\Kodutoo1\\ArvuArvamine\\ArvuArvamine\\Program.cs",
+              "RelativeToolTip": "ArvuArvamine\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T01:32:49.812Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

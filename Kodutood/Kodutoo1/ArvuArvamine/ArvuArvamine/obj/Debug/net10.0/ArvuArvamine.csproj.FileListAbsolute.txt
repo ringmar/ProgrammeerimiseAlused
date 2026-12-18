@@ -1,0 +1,17 @@
+C:\Users\User\progalused\ProgrammeerimiseAlused\Kodutood\Kodutoo1\ArvuArvamine\ArvuArvamine\bin\Debug\net10.0\ArvuArvamine.exe
+C:\Users\User\progalused\ProgrammeerimiseAlused\Kodutood\Kodutoo1\ArvuArvamine\ArvuArvamine\bin\Debug\net10.0\ArvuArvamine.deps.json
+C:\Users\User\progalused\ProgrammeerimiseAlused\Kodutood\Kodutoo1\ArvuArvamine\ArvuArvamine\bin\Debug\net10.0\ArvuArvamine.runtimeconfig.json
+C:\Users\User\progalused\ProgrammeerimiseAlused\Kodutood\Kodutoo1\ArvuArvamine\ArvuArvamine\bin\Debug\net10.0\ArvuArvamine.runtimeconfig.dev.json
+C:\Users\User\progalused\ProgrammeerimiseAlused\Kodutood\Kodutoo1\ArvuArvamine\ArvuArvamine\bin\Debug\net10.0\ArvuArvamine.dll
+C:\Users\User\progalused\ProgrammeerimiseAlused\Kodutood\Kodutoo1\ArvuArvamine\ArvuArvamine\bin\Debug\net10.0\ArvuArvamine.pdb
+C:\Users\User\progalused\ProgrammeerimiseAlused\Kodutood\Kodutoo1\ArvuArvamine\ArvuArvamine\obj\Debug\net10.0\ArvuArvamine.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\progalused\ProgrammeerimiseAlused\Kodutood\Kodutoo1\ArvuArvamine\ArvuArvamine\obj\Debug\net10.0\ArvuArvamine.AssemblyInfoInputs.cache
+C:\Users\User\progalused\ProgrammeerimiseAlused\Kodutood\Kodutoo1\ArvuArvamine\ArvuArvamine\obj\Debug\net10.0\ArvuArvamine.AssemblyInfo.cs
+C:\Users\User\progalused\ProgrammeerimiseAlused\Kodutood\Kodutoo1\ArvuArvamine\ArvuArvamine\obj\Debug\net10.0\ArvuArvamine.csproj.CoreCompileInputs.cache
+C:\Users\User\progalused\ProgrammeerimiseAlused\Kodutood\Kodutoo1\ArvuArvamine\ArvuArvamine\obj\Debug\net10.0\ArvuArvamine.sourcelink.json
+C:\Users\User\progalused\ProgrammeerimiseAlused\Kodutood\Kodutoo1\ArvuArvamine\ArvuArvamine\obj\Debug\net10.0\ArvuArvamine.dll
+C:\Users\User\progalused\ProgrammeerimiseAlused\Kodutood\Kodutoo1\ArvuArvamine\ArvuArvamine\obj\Debug\net10.0\refint\ArvuArvamine.dll
+C:\Users\User\progalused\ProgrammeerimiseAlused\Kodutood\Kodutoo1\ArvuArvamine\ArvuArvamine\obj\Debug\net10.0\ArvuArvamine.pdb
+C:\Users\User\progalused\ProgrammeerimiseAlused\Kodutood\Kodutoo1\ArvuArvamine\ArvuArvamine\obj\Debug\net10.0\ArvuArvamine.genruntimeconfig.cache
+C:\Users\User\progalused\ProgrammeerimiseAlused\Kodutood\Kodutoo1\ArvuArvamine\ArvuArvamine\obj\Debug\net10.0\ref\ArvuArvamine.dll
+C:\Users\User\progalused\ProgrammeerimiseAlused\Kodutood\Kodutoo1\ArvuArvamine\ArvuArvamine\obj\Debug\net10.0\ArvuArva.16A85BF4.Up2Date

@@ -1,0 +1,16 @@
+C:\Users\User\source\repos\RssAgregaator\RssAgregaator\bin\Debug\net10.0\RssAgregaator.exe
+C:\Users\User\source\repos\RssAgregaator\RssAgregaator\bin\Debug\net10.0\RssAgregaator.deps.json
+C:\Users\User\source\repos\RssAgregaator\RssAgregaator\bin\Debug\net10.0\RssAgregaator.runtimeconfig.json
+C:\Users\User\source\repos\RssAgregaator\RssAgregaator\bin\Debug\net10.0\RssAgregaator.runtimeconfig.dev.json
+C:\Users\User\source\repos\RssAgregaator\RssAgregaator\bin\Debug\net10.0\RssAgregaator.dll
+C:\Users\User\source\repos\RssAgregaator\RssAgregaator\bin\Debug\net10.0\RssAgregaator.pdb
+C:\Users\User\source\repos\RssAgregaator\RssAgregaator\obj\Debug\net10.0\RssAgregaator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\RssAgregaator\RssAgregaator\obj\Debug\net10.0\RssAgregaator.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\RssAgregaator\RssAgregaator\obj\Debug\net10.0\RssAgregaator.AssemblyInfo.cs
+C:\Users\User\source\repos\RssAgregaator\RssAgregaator\obj\Debug\net10.0\RssAgregaator.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\RssAgregaator\RssAgregaator\obj\Debug\net10.0\RssAgregaator.dll
+C:\Users\User\source\repos\RssAgregaator\RssAgregaator\obj\Debug\net10.0\refint\RssAgregaator.dll
+C:\Users\User\source\repos\RssAgregaator\RssAgregaator\obj\Debug\net10.0\RssAgregaator.pdb
+C:\Users\User\source\repos\RssAgregaator\RssAgregaator\obj\Debug\net10.0\RssAgregaator.genruntimeconfig.cache
+C:\Users\User\source\repos\RssAgregaator\RssAgregaator\obj\Debug\net10.0\ref\RssAgregaator.dll
+C:\Users\User\source\repos\RssAgregaator\RssAgregaator\obj\Debug\net10.0\RssAgreg.749A61B2.Up2Date
